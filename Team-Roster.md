@@ -1,32 +1,32 @@
-# Griffin Kaufman
+## Griffin Kaufman
 
 
 ***
 
 
-# Cameron Tait
+## Cameron Tait
 
 
 ***
 
 
-# Connor Turco
+## Connor Turco
 
 
 ***
 
 
-# Pratik Danu
+## Pratik Danu
 
 
 ***
 
 
-# Chase Cohn
+## Chase Cohn
 
 
 ***
 
 
-# Robert Manning
+## Robert Manning
 
