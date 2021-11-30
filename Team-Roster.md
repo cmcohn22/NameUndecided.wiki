@@ -12,7 +12,7 @@
 
 
 ## Connor Turco
-*backend
+* backend
 
 ***
 
@@ -24,7 +24,7 @@
 
 
 ## Chase Cohn
-*login/signup
+* login/signup
 
 ***
 
