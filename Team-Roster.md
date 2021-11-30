@@ -6,12 +6,13 @@
 
 ## Cameron Tait
 
+* login/signup
 
 ***
 
 
 ## Connor Turco
-
+*backend
 
 ***
 
@@ -23,7 +24,7 @@
 
 
 ## Chase Cohn
-
+*login/signup
 
 ***
 
