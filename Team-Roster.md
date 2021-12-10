@@ -18,13 +18,13 @@
 
 
 ## Pratik Danu
-* Pratik was able to make sure the app was able to create new group chats with credentials specified by the user. This included creating new instances of specific classes that were then used by other API calls in the application. Pratik fed in the credentials from user input into certain APIs that were created by Connor in order to initialize a specific group chat. Pratik was very good at motivating the group to hold team meetings and stay on track.
+* Pratik was able to make sure the app was able to create new group chats with credentials specified by the user. This included creating new instances of specific classes that were then used by other API calls in the application. Pratik fed in the credentials from user input into certain APIs that were created by Connor in order to initialize a specific group chat. He also worked on feeding in user location to the front end and back end. Additionally, worked to create a functioning keyboard with access to keyboard languages and delegation. Pratik was very good at motivating the group to hold team meetings and stay on track.
 
 ***
 
 
 ## Chase Cohn
-* Chase was deemed the project manager of the group. Chase was in charge of delegating tasks and motivating the group to provide continuous progress on the application. Chase also worked with Cameron to make sure the Sign Up / Login page was up and running successfully. Chase was very good at staying positive and helping the group work through their issues. Chase fixed all the merge errors we had and labelled himself as a "Github God".
+* Chase was deemed the project manager of the group. Chase was in charge of delegating tasks and motivating the group to provide continuous progress on the application. Chase also worked with Cameron to make sure the Sign Up / Login page was up and running successfully. Chase worked on setting up the web-sockets on the front end so users could send/receive messages. Chase was very good at staying positive and helping the group work through their issues. Chase fixed all the merge errors we had and labelled himself as a "Github God".
 
 ***
 
