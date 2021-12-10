@@ -30,4 +30,4 @@
 
 
 ## Robert Manning
-* Robert helped make the plan for our application going forward. Robert led the group in determining which features of our application would be considered a skeletal product and which features would be apart of the MVP. Robert worked with Griffin on creating the Active Chats page which communicated with the backend through API endpoints.
+* Robert helped make the plan for our application going forward. Robert led the group in determining which features of our application would be considered a skeletal product and which features would be apart of the MVP. Robert worked on creating the Active Chats page which communicated with the backend through API endpoints. Robert also worked with Griffin on creating the User Settings page as well as the Chat Settings page. Additionally, with the rest of the group, Robert did a lot of usability testing between the frontend and backend. 
